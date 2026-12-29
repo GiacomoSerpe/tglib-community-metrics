@@ -3,10 +3,6 @@
 This repository documents my contribution to TGLib,
 an open-source library for temporal graph analysis.
 
-The contribution was developed as part of my master's
-thesis in Computer Science at the University of Rome
-Tor Vergata, supervised by Professor Luciano Gualà.
-
 ## Implemented Metrics
 
 - Average Separability (AS)
